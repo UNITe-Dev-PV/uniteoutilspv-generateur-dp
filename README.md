@@ -1,6 +1,6 @@
 # Générateur de dossier DP
 
-[![Tests](https://github.com/eliott-mo/uniteoutilspv-generateur-dp/actions/workflows/tests.yml/badge.svg)](https://github.com/eliott-mo/uniteoutilspv-generateur-dp/actions/workflows/tests.yml)
+[![Tests](https://github.com/UNITe-Dev-PV/uniteoutilspv-generateur-dp/actions/workflows/tests.yml/badge.svg)](https://github.com/UNITe-Dev-PV/uniteoutilspv-generateur-dp/actions/workflows/tests.yml)
 
 Production interne des dossiers de déclaration préalable pour les centrales
 photovoltaïques au sol de moins de 3 MWc.
