@@ -117,7 +117,7 @@ moteur `Planche` du lot 1.
   À faire après chaque poussée :
 
   ```bash
-  curl -s "https://api.github.com/repos/eliott-mo/uniteoutilspv-generateur-dp/actions/runs?per_page=5"
+  curl -s "https://api.github.com/repos/UNITe-Dev-PV/uniteoutilspv-generateur-dp/actions/runs?per_page=5"
   ```
 
   Les champs qui comptent sont `head_sha`, `status` et `conclusion`. Vérifié le
